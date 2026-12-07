@@ -16,9 +16,9 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
-* 🐚 [A couple tiny Codex TUI features](https://brandur.org/fragments/codex-tui-tiny-features) <sub><em>September 17, 2026</em></sub>
-* 🐚 [15 years later, a day without Tmux](https://brandur.org/fragments/tmux-15-years) <sub><em>September 17, 2026</em></sub>
-* 🐚 [Does anyone run Postgres without PgBouncer?](https://brandur.org/fragments/postgres-without-pgbouncer) <sub><em>August 12, 2026</em></sub>
+* 🐚 [The Tantalus effect](https://brandur.org/fragments/tantalus-effect) <sub><em>December 6, 2026</em></sub>
+* 🐚 [The time for a moonshot is now](https://brandur.org/fragments/moonshot) <sub><em>December 2, 2026</em></sub>
+* 🐚 [Consider the fugu (joining Turbopuffer)](https://brandur.org/fragments/consider-the-fugu) <sub><em>November 30, 2026</em></sub>
 
 ---
 
@@ -32,9 +32,9 @@ Once in a while, I write longer form [**articles**](https://brandur.org/articles
 
 As often as I can, I post a daily photo and update to [**sequences**](https://brandur.org/sequences):
 
+* 📷 [112 — Tropical rain](https://brandur.org/sequences/112) <sub><em>December 2, 2026</em></sub>
 * 📷 [111 — Ladyslipper](https://brandur.org/sequences/111) <sub><em>June 19, 2026</em></sub>
 * 📷 [110 — Bull Creek Hills](https://brandur.org/sequences/110) <sub><em>June 18, 2026</em></sub>
-* 📷 [109 — Monolith](https://brandur.org/sequences/109) <sub><em>June 17, 2026</em></sub>
 
 ---
 

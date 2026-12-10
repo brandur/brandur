@@ -16,9 +16,9 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
+* 🐚 [I built an alternative DB ranking](https://brandur.org/fragments/db-rankings) <sub><em>December 10, 2026</em></sub>
 * 🐚 [The Tantalus effect](https://brandur.org/fragments/tantalus-effect) <sub><em>December 6, 2026</em></sub>
 * 🐚 [The time for a moonshot is now](https://brandur.org/fragments/moonshot) <sub><em>December 2, 2026</em></sub>
-* 🐚 [Consider the fugu (joining Turbopuffer)](https://brandur.org/fragments/consider-the-fugu) <sub><em>November 30, 2026</em></sub>
 
 ---
 

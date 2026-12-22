@@ -32,9 +32,9 @@ Once in a while, I write longer form [**articles**](https://brandur.org/articles
 
 As often as I can, I post a daily photo and update to [**sequences**](https://brandur.org/sequences):
 
+* 📷 [113 — Sogod](https://brandur.org/sequences/113) <sub><em>December 21, 2026</em></sub>
 * 📷 [112 — Tropical rain](https://brandur.org/sequences/112) <sub><em>December 2, 2026</em></sub>
 * 📷 [111 — Ladyslipper](https://brandur.org/sequences/111) <sub><em>June 19, 2026</em></sub>
-* 📷 [110 — Bull Creek Hills](https://brandur.org/sequences/110) <sub><em>June 18, 2026</em></sub>
 
 ---
 

@@ -14,7 +14,6 @@ import (
 	"time"
 
 	"golang.org/x/sync/errgroup"
-	"golang.org/x/xerrors"
 )
 
 func main() {
@@ -187,7 +186,7 @@ func getAtomFeedEntries(ctx context.Context, url string) ([]*Entry, error) {
 	}
 
 	if resp.StatusCode != http.StatusOK {
-		return nil, xerrors.Errorf("non-200 status code fetching URL '%s': %v",
+		return nil, fmt.Errorf("non-200 status code fetching URL '%s': %v",
 			url, string(body))
 	}
 
@@ -195,7 +194,7 @@ func getAtomFeedEntries(ctx context.Context, url string) ([]*Entry, error) {
 
 	err = xml.Unmarshal(body, &feed)
 	if err != nil {
-		return nil, xerrors.Errorf("error unmarshaling Atom feed XML: %w", err)
+		return nil, fmt.Errorf("error unmarshaling Atom feed XML: %w", err)
 	}
 
 	return feed.Entries, nil
@@ -206,18 +205,18 @@ func getAtomFeedEntries(ctx context.Context, url string) ([]*Entry, error) {
 func getURLData(ctx context.Context, url string) (*http.Response, []byte, error) {
 	req, err := http.NewRequestWithContext(ctx, http.MethodGet, url, nil)
 	if err != nil {
-		return nil, nil, xerrors.Errorf("error creating request: %w", err)
+		return nil, nil, fmt.Errorf("error creating request: %w", err)
 	}
 
 	resp, err := http.DefaultClient.Do(req)
 	if err != nil {
-		return nil, nil, xerrors.Errorf("error fetching URL '%s': %w", url, err)
+		return nil, nil, fmt.Errorf("error fetching URL '%s': %w", url, err)
 	}
 	defer resp.Body.Close()
 
 	body, err := io.ReadAll(resp.Body)
 	if err != nil {
-		return nil, nil, xerrors.Errorf("error reading response body from URL '%s': %w", url, err)
+		return nil, nil, fmt.Errorf("error reading response body from URL '%s': %w", url, err)
 	}
 
 	return resp, body, nil
@@ -280,7 +279,7 @@ func renderTemplateToStdout(readmeData *READMEData) error {
 
 	err := readmeTemplate.ExecuteTemplate(os.Stdout, "README.md.tmpl", readmeData)
 	if err != nil {
-		return xerrors.Errorf("error rendering README.md template: %w", err)
+		return fmt.Errorf("error rendering README.md template: %w", err)
 	}
 
 	return nil

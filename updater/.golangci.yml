@@ -4,11 +4,17 @@ linters:
   default: all
 
   disable:
+    # deprecated, and replaced by gomodguard_v2
+    - gomodguard
+
     # obnoxious
     - cyclop
     - depguard
     - dupl
+    # wants a sentinel error for every error, even one-off messages
+    - err113
     - exhaustruct
+    - exhaustruct_v5
     - forcetypeassert
     - funlen
     - gochecknoglobals
@@ -20,17 +26,18 @@ linters:
     - lll
     - mnd
     - nlreturn
+    - noinlineerr
     - paralleltest
     - testpackage
     - varnamelen
     - wsl
+    - wsl_v5
 
   settings:
     forbidigo:
       forbid:
         - pattern: ^errors\.Wrap$
         - pattern: ^errors\.Wrapf$
-        - pattern: ^fmt\.Errorf$
 
     gocritic:
       disabled-checks:

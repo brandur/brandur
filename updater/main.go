@@ -4,9 +4,11 @@ import (
 	"context"
 	"encoding/xml"
 	"fmt"
+	"html"
 	"io"
 	"net/http"
 	"os"
+	"regexp"
 	"strings"
 	"text/template"
 	"time"
@@ -30,6 +32,28 @@ func main() {
 			var err error
 			readmeData.Articles, err = getAtomFeedEntries(ctx, baseURL+"/articles.atom")
 			return err
+		})
+
+		//
+		// Atoms
+		//
+		errGroup.Go(func() error {
+			var err error
+			readmeData.Atoms, err = getAtomFeedEntries(ctx, baseURL+"/atoms.atom")
+			if err != nil {
+				return err
+			}
+
+			// Atoms are untitled (their feed titles are only an opaque ID), so
+			// use a truncated excerpt of their content instead. Those without
+			// any text (e.g. only a photo) keep their original title.
+			for _, entry := range readmeData.Atoms {
+				if text := htmlToText(entry.Content); text != "" {
+					entry.Title = truncate(text, atomMaxLength)
+				}
+			}
+
+			return nil
 		})
 
 		//
@@ -91,6 +115,9 @@ func main() {
 
 const baseURL = "https://brandur.org"
 
+// Maximum length in characters of an atom's excerpt, not including ellipsis.
+const atomMaxLength = 100
+
 // A backoff schedule for when and how often to retry failed HTTP requests. The
 // first element is the time to wait after the first failure, the second the
 // time to wait after the second failure, etc. After reaching the last element,
@@ -102,6 +129,18 @@ var backoffSchedule = []time.Duration{
 }
 
 var localLocation = mustLocation("America/Los_Angeles")
+
+var htmlTagRE = regexp.MustCompile(`<[^>]*>`)
+
+var markdownEscaper = strings.NewReplacer(
+	`\`, `\\`,
+	"`", "\\`",
+	`*`, `\*`,
+	`_`, `\_`,
+	`[`, `\[`,
+	`]`, `\]`,
+	`~`, `\~`,
+)
 
 // Feed represents an Atom feed. Used for deserializing XML.
 type Feed struct {
@@ -116,6 +155,7 @@ type Entry struct {
 	Link struct {
 		Href string `xml:"href,attr"`
 	} `xml:"link"`
+	Content   string    `xml:"content"`
 	Summary   string    `xml:"summary"`
 	Title     string    `xml:"title"`
 	Published time.Time `xml:"published"`
@@ -125,6 +165,7 @@ type Entry struct {
 // new version of `README.md`.
 type READMEData struct {
 	Articles   []*Entry
+	Atoms      []*Entry
 	Fragments  []*Entry
 	Nanoglyphs []*Entry
 	Sequences  []*Entry
@@ -207,6 +248,19 @@ func getURLDataWithRetries(ctx context.Context, url string) (*http.Response, []b
 	return resp, body, nil
 }
 
+// Strips HTML down to plain text on a single line. Only suitable for trusted,
+// well-formed HTML like that from our own feeds.
+func htmlToText(s string) string {
+	s = html.UnescapeString(htmlTagRE.ReplaceAllString(s, ""))
+	return strings.Join(strings.Fields(s), " ")
+}
+
+// Escapes characters that Markdown would otherwise interpret as inline
+// formatting.
+func markdownEscape(s string) string {
+	return markdownEscaper.Replace(s)
+}
+
 func mustLocation(locationName string) *time.Location {
 	locatio, err := time.LoadLocation(locationName)
 	if err != nil {
@@ -220,6 +274,7 @@ func renderTemplateToStdout(readmeData *READMEData) error {
 		template.New("").Funcs(template.FuncMap{
 			"FormatTimeLocal": formatTimeLocal,
 			"HTMLEscape":      template.HTMLEscapeString,
+			"MarkdownEscape":  markdownEscape,
 		}).ParseFiles("README.md.tmpl"),
 	)
 
@@ -229,4 +284,24 @@ func renderTemplateToStdout(readmeData *READMEData) error {
 	}
 
 	return nil
+}
+
+// Truncates a string to a maximum number of characters, preferring to break
+// between words, and adding an ellipsis if anything was cut.
+func truncate(s string, maxLength int) string {
+	runes := []rune(s)
+	if len(runes) <= maxLength {
+		return s
+	}
+
+	truncated := string(runes[:maxLength])
+
+	// Back up to the last full word unless the cut already landed on one.
+	if runes[maxLength] != ' ' {
+		if i := strings.LastIndex(truncated, " "); i > 0 {
+			truncated = truncated[:i]
+		}
+	}
+
+	return strings.TrimRight(truncated, " .,:;—-") + "…"
 }

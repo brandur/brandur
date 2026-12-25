@@ -20,6 +20,13 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 ---
 
+Even shorter thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
+{{range (slice .Atoms 0 3)}}
+* 🌱 [{{.Title | MarkdownEscape | HTMLEscape}}]({{.Link.Href}}) <sub><em>{{FormatTimeLocal .Published}}</em></sub>
+{{- end}}
+
+---
+
 Once in a while, I write longer form [**articles**](https://brandur.org/articles):
 {{range (slice .Articles 0 3)}}
 * 📖 [{{HTMLEscape .Title}}]({{.Link.Href}}) <sub><em>{{FormatTimeLocal .Published}}</em></sub>

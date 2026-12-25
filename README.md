@@ -22,6 +22,14 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 ---
 
+Even shorter thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
+
+* 🌱 [After some cajoling on X by our CEO, I put together a featherweight version of this site’s homepage…](https://brandur.org/atoms/hgqziss) <sub><em>December 24, 2026</em></sub>
+* 🌱 [See iDRex, Doom running in Rex. Some notable features: Never links against Rex. It reads and writes…](https://brandur.org/atoms/hgq7f4k) <sub><em>December 23, 2026</em></sub>
+* 🌱 [Published fragment Ten years of tech debt before noon. Total dep reduction in this site’s generator…](https://brandur.org/atoms/hgq6uts) <sub><em>December 23, 2026</em></sub>
+
+---
+
 Once in a while, I write longer form [**articles**](https://brandur.org/articles):
 
 * 📖 [The Minimum Viable Unit of Saleable Software](https://brandur.org/minimum-viable-unit) <sub><em>May 31, 2026</em></sub>

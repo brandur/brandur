@@ -16,17 +16,17 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
+* 🐚 [Using the Program Resume Protocol (OSC 7577) in your own programs](https://brandur.org/fragments/program-resume) <sub><em>December 26, 2026</em></sub>
 * 🐚 [Ten years of tech debt before noon](https://brandur.org/fragments/ten-years-before-noon) <sub><em>December 23, 2026</em></sub>
 * 🐚 [The prompt parent paradox](https://brandur.org/fragments/prompt-parent-paradox) <sub><em>December 22, 2026</em></sub>
-* 🐚 [Do humans still read the web?](https://brandur.org/fragments/humans-reading) <sub><em>December 20, 2026</em></sub>
 
 ---
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [Weekly Apple security updates getting you down? Published fragment Using the Program Resume Protocol…](https://brandur.org/atoms/hgrxtwc) <sub><em>December 26, 2026</em></sub>
 * 🌱 [A few days ago I tweeted about how custom dashboards are already better than multi-billionaire BI…](https://brandur.org/atoms/hgrimi2) <sub><em>December 25, 2026</em></sub>
 * 🌱 [After some cajoling on X by our CEO, I put together a featherweight version of this site’s homepage…](https://brandur.org/atoms/hgqziss) <sub><em>December 24, 2026</em></sub>
-* 🌱 [See iDRex, Doom running in Rex. Some notable features: Never links against Rex. It reads and writes…](https://brandur.org/atoms/hgq7f4k) <sub><em>December 23, 2026</em></sub>
 
 ---
 

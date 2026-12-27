@@ -24,9 +24,9 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [I added AVIF versions of all photos on the site. Even competing against highly optimized JPEG or…](https://brandur.org/atoms/hgsma3s) <sub><em>December 27, 2026</em></sub>
 * 🌱 [Weekly Apple security updates getting you down? Published fragment Using the Program Resume Protocol…](https://brandur.org/atoms/hgrxtwc) <sub><em>December 26, 2026</em></sub>
 * 🌱 [A few days ago I tweeted about how custom dashboards are already better than multi-billionaire BI…](https://brandur.org/atoms/hgrimi2) <sub><em>December 25, 2026</em></sub>
-* 🌱 [After some cajoling on X by our CEO, I put together a featherweight version of this site’s homepage…](https://brandur.org/atoms/hgqziss) <sub><em>December 24, 2026</em></sub>
 
 ---
 

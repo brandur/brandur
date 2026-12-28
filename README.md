@@ -24,9 +24,9 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [Published sequence 114, the venerable hār. I’m in Calgary for the holidays. A spectacular effect…](https://brandur.org/atoms/hgss2l2) <sub><em>December 27, 2026</em></sub>
+* 🌱 [From Noah: Winamp + Winamp skins in Rex. I for one cannot wait to get my music into a mouse-less…](https://brandur.org/atoms/hgsrrd2) <sub><em>December 27, 2026</em></sub>
 * 🌱 [I added AVIF versions of all photos on the site. Even competing against highly optimized JPEG or…](https://brandur.org/atoms/hgsma3s) <sub><em>December 27, 2026</em></sub>
-* 🌱 [Weekly Apple security updates getting you down? Published fragment Using the Program Resume Protocol…](https://brandur.org/atoms/hgrxtwc) <sub><em>December 26, 2026</em></sub>
-* 🌱 [A few days ago I tweeted about how custom dashboards are already better than multi-billionaire BI…](https://brandur.org/atoms/hgrimi2) <sub><em>December 25, 2026</em></sub>
 
 ---
 
@@ -40,9 +40,9 @@ Once in a while, I write longer form [**articles**](https://brandur.org/articles
 
 As often as I can, I post a daily photo and update to [**sequences**](https://brandur.org/sequences):
 
+* 📷 [114 — The venerable hār](https://brandur.org/sequences/114) <sub><em>December 27, 2026</em></sub>
 * 📷 [113 — Sogod](https://brandur.org/sequences/113) <sub><em>December 21, 2026</em></sub>
 * 📷 [112 — Tropical rain](https://brandur.org/sequences/112) <sub><em>December 2, 2026</em></sub>
-* 📷 [111 — Ladyslipper](https://brandur.org/sequences/111) <sub><em>June 19, 2026</em></sub>
 
 ---
 

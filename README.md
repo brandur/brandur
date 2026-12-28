@@ -24,9 +24,9 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [I will be using Bluesky anti-testimonials in a new series of le beau monde ads for DB Rankings. My…](https://brandur.org/atoms/hgsz7nc) <sub><em>December 27, 2026</em></sub>
 * 🌱 [Published sequence 114, the venerable hār. I’m in Calgary for the holidays. A spectacular effect…](https://brandur.org/atoms/hgss2l2) <sub><em>December 27, 2026</em></sub>
 * 🌱 [From Noah: Winamp + Winamp skins in Rex. I for one cannot wait to get my music into a mouse-less…](https://brandur.org/atoms/hgsrrd2) <sub><em>December 27, 2026</em></sub>
-* 🌱 [I added AVIF versions of all photos on the site. Even competing against highly optimized JPEG or…](https://brandur.org/atoms/hgsma3s) <sub><em>December 27, 2026</em></sub>
 
 ---
 

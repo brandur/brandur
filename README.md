@@ -16,9 +16,9 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
+* 🐚 [Vetfiles: Custom lints in Go 1.28](https://brandur.org/fragments/go-vetfiles) <sub><em>December 28, 2026</em></sub>
 * 🐚 [Using the Program Resume Protocol (OSC 7577) in your own programs](https://brandur.org/fragments/program-resume) <sub><em>December 26, 2026</em></sub>
 * 🐚 [Ten years of tech debt before noon](https://brandur.org/fragments/ten-years-before-noon) <sub><em>December 23, 2026</em></sub>
-* 🐚 [The prompt parent paradox](https://brandur.org/fragments/prompt-parent-paradox) <sub><em>December 22, 2026</em></sub>
 
 ---
 

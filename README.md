@@ -16,17 +16,17 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
+* 🐚 [The Violet Bestiary](https://brandur.org/fragments/violet-bestiary) <sub><em>December 28, 2026</em></sub>
 * 🐚 [Vetfiles: Custom lints in Go 1.28](https://brandur.org/fragments/go-vetfiles) <sub><em>December 28, 2026</em></sub>
 * 🐚 [Using the Program Resume Protocol (OSC 7577) in your own programs](https://brandur.org/fragments/program-resume) <sub><em>December 26, 2026</em></sub>
-* 🐚 [Ten years of tech debt before noon](https://brandur.org/fragments/ten-years-before-noon) <sub><em>December 23, 2026</em></sub>
 
 ---
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [Published fragment The Violet Bestiary, on launching an homage to the Heroku fugu and the rest of…](https://brandur.org/atoms/hgtoul2) <sub><em>December 28, 2026</em></sub>
+* 🌱 [Published fragment Vetfiles: Custom lints in Go 1.28, on custom lints baked into go test…](https://brandur.org/atoms/hgtorqc) <sub><em>December 28, 2026</em></sub>
 * 🌱 [I know multiple people who’ve prompted Astra/Opus to one shot what a year ago would’ve been the most…](https://brandur.org/atoms/hgtdvlc) <sub><em>December 28, 2026</em></sub>
-* 🌱 [I will be using Bluesky anti-testimonials in a new series of le beau monde ads for DB Rankings. My…](https://brandur.org/atoms/hgsz7nc) <sub><em>December 27, 2026</em></sub>
-* 🌱 [Published sequence 114, the venerable hār. I’m in Calgary for the holidays. A spectacular effect…](https://brandur.org/atoms/hgss2l2) <sub><em>December 27, 2026</em></sub>
 
 ---
 

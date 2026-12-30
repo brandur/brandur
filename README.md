@@ -16,17 +16,17 @@ I'm a sometimes writer. Most frequently by publishing a newsletter called [**Nan
 
 I put other stream of consciousness thoughts into tiny blog posts called [**fragments**](https://brandur.org/fragments):
 
+* 🐚 [It&#39;s time for a 2nd golden age of web design](https://brandur.org/fragments/2nd-golden-age) <sub><em>December 30, 2026</em></sub>
 * 🐚 [The Violet Bestiary](https://brandur.org/fragments/violet-bestiary) <sub><em>December 28, 2026</em></sub>
 * 🐚 [Vetfiles: Custom lints in Go 1.28](https://brandur.org/fragments/go-vetfiles) <sub><em>December 28, 2026</em></sub>
-* 🐚 [Using the Program Resume Protocol (OSC 7577) in your own programs](https://brandur.org/fragments/program-resume) <sub><em>December 26, 2026</em></sub>
 
 ---
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [Published fragment It’s time for a 2nd golden age of web design, on how the wildly creative CSS…](https://brandur.org/atoms/hgup7ek) <sub><em>December 30, 2026</em></sub>
 * 🌱 [Published fragment The Violet Bestiary, on launching an homage to the Heroku fugu and the rest of…](https://brandur.org/atoms/hgtoul2) <sub><em>December 28, 2026</em></sub>
 * 🌱 [Published fragment Vetfiles: Custom lints in Go 1.28, on custom lints baked into go test…](https://brandur.org/atoms/hgtorqc) <sub><em>December 28, 2026</em></sub>
-* 🌱 [I know multiple people who’ve prompted Astra/Opus to one shot what a year ago would’ve been the most…](https://brandur.org/atoms/hgtdvlc) <sub><em>December 28, 2026</em></sub>
 
 ---
 

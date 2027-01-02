@@ -24,9 +24,9 @@ I put other stream of consciousness thoughts into tiny blog posts called [**frag
 
 Tweet-length thoughts, links, and works in progress go up as [**atoms**](https://brandur.org/atoms):
 
+* 🌱 [DB Rankings has published its December results. Docker Hub joins as a scoring input, contributing…](https://brandur.org/atoms/hgwhty2) <sub><em>January 2, 2027</em></sub>
 * 🌱 [Met an old family friend last night. He’s a civil engineer by trade, but more AI-pilled than most…](https://brandur.org/atoms/hgve6hs) <sub><em>December 31, 2026</em></sub>
 * 🌱 [“Drive me back to the academy,” Buckman said. “I don’t think I can drive; I’m shaking too bad.” He…](https://brandur.org/atoms/hgvbexc) <sub><em>December 31, 2026</em></sub>
-* 🌱 [Published fragment It’s time for a 2nd golden age of web design, on how the wildly creative CSS…](https://brandur.org/atoms/hgup7ek) <sub><em>December 30, 2026</em></sub>
 
 ---
 
